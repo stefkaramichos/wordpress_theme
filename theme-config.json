@@ -1,0 +1,113 @@
+{
+  "name": "Psicóloga Moderno",
+  "version": "1.0.0",
+  "description": "Um tema WordPress moderno e elegante para consultórios de psicologia",
+  "author": "Design Studio",
+  "homepage": "https://psicologia.com.br",
+  "keywords": ["psicologia", "consultório", "terapia", "moderno", "responsivo"],
+  "pages": {
+    "home": {
+      "title": "Início",
+      "slug": "/",
+      "template": "front-page.php",
+      "description": "Página inicial com hero section e destaques"
+    },
+    "services": {
+      "title": "Serviços",
+      "slug": "/servicos",
+      "template": "page-servicos.php",
+      "description": "Detalhes dos serviços, preços e abordagens terapêuticas"
+    },
+    "biography": {
+      "title": "Biográfico",
+      "slug": "/biografico",
+      "template": "page-biografico.php",
+      "description": "Informações sobre a psicóloga, formação e especialidades"
+    },
+    "office": {
+      "title": "Escritório",
+      "slug": "/escritorio",
+      "template": "page-escritorio.php",
+      "description": "Galeria do escritório, localização e informações de acesso"
+    },
+    "contact": {
+      "title": "Contato",
+      "slug": "/contato",
+      "template": "page-contato.php",
+      "description": "Formulário de contato, informações de localização e FAQ"
+    }
+  },
+  "features": {
+    "responsive": {
+      "enabled": true,
+      "breakpoints": ["768px", "480px"]
+    },
+    "animations": {
+      "enabled": true,
+      "effects": ["fade-in", "slide-up", "slide-left", "scale-on-hover"]
+    },
+    "colors": {
+      "primary-beige": "#E8E8E0",
+      "light-cream": "#F5F3F0",
+      "accent-brown": "#A89080",
+      "dark-brown": "#5C5C5C",
+      "text-dark": "#3A3A3A",
+      "gold-accent": "#C4A57B"
+    },
+    "typography": {
+      "font-family": "Segoe UI, Tahoma, Geneva, Verdana, sans-serif",
+      "h1-size": "3.5rem",
+      "h2-size": "2.5rem",
+      "h3-size": "1.4rem",
+      "body-size": "1rem"
+    }
+  },
+  "sections": {
+    "hero": {
+      "name": "Hero Section",
+      "components": ["title", "subtitle", "buttons"]
+    },
+    "services-grid": {
+      "name": "Serviços em Grade",
+      "components": ["cards", "icons", "descriptions"]
+    },
+    "gallery": {
+      "name": "Galeria Interativa",
+      "components": ["images", "overlay", "hover-effect"]
+    },
+    "contact-form": {
+      "name": "Formulário de Contato",
+      "components": ["fields", "validation", "submission"]
+    },
+    "faq": {
+      "name": "Perguntas Frequentes",
+      "components": ["accordion", "questions", "answers"]
+    },
+    "cta": {
+      "name": "Call-to-Action",
+      "components": ["heading", "description", "buttons"]
+    }
+  },
+  "setup-instructions": {
+    "step1": "Extrair arquivos para /wp-content/themes/psychologist/",
+    "step2": "Ativar tema em WordPress Admin",
+    "step3": "Criar 5 páginas principais",
+    "step4": "Configurar menu de navegação",
+    "step5": "Customizar informações de contato",
+    "step6": "Adicionar imagens e conteúdo",
+    "step7": "Testar em diferentes dispositivos",
+    "step8": "Ativar plugins de SEO"
+  },
+  "recommended-plugins": [
+    "contact-form-7",
+    "yoast-seo",
+    "wp-rocket",
+    "wordfence",
+    "akismet"
+  ],
+  "minimum-requirements": {
+    "wordpress": "5.0+",
+    "php": "7.2+",
+    "mysql": "5.6+"
+  }
+}
