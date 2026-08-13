@@ -16,6 +16,8 @@ register_nav_menus(array(
 
 // Ενσωματώστε στυλ και σενάρια
 function psychologist_scripts() {
+    // Προσθέστε Google Fonts
+    wp_enqueue_style('google-fonts', 'https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Raleway:wght@300;400;500;600&display=swap');
     wp_enqueue_style('psychologist-style', get_stylesheet_uri());
     wp_enqueue_script('psychologist-main', get_template_directory_uri() . '/js/main.js', array(), '1.0', true);
 }

@@ -12,6 +12,22 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     });
 });
 
+// Parallax effect για sections με animations
+window.addEventListener('scroll', function() {
+    const parallaxElements = document.querySelectorAll('.hero, .bio-preview');
+    parallaxElements.forEach(el => {
+        if (el) {
+            const scrollPosition = window.scrollY;
+            const elementOffset = el.offsetTop;
+            const distance = scrollPosition - elementOffset;
+            
+            if (el.style.backgroundAttachment !== 'fixed') {
+                el.style.backgroundPosition = `0 ${distance * 0.5}px`;
+            }
+        }
+    });
+});
+
 // Κινητοποίηση στοιχείων κατά την κύλιση
 const observerOptions = {
     threshold: 0.1,
@@ -28,7 +44,7 @@ const observer = new IntersectionObserver(function(entries) {
 }, observerOptions);
 
 // Παρατηρήστε όλες τις κάρτες και στοιχεία υπηρεσιών
-document.querySelectorAll('.card, .service-item, .gallery-item').forEach(el => {
+document.querySelectorAll('.card, .service-item, .gallery-item, .bio-preview-image').forEach(el => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(20px)';
     el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
@@ -43,14 +59,16 @@ function toggleMobileMenu() {
     }
 }
 
-// Φόντο της γραμμής έργου κατά την κύλιση
+// Φόντο της γραμμής έργου κατά την κύλιση - ενισχυμένο
 window.addEventListener('scroll', function() {
     const header = document.querySelector('header');
     if (header) {
         if (window.scrollY > 50) {
-            header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+            header.style.boxShadow = '0 8px 30px rgba(0, 0, 0, 0.12)';
+            header.style.backgroundColor = 'rgba(255, 249, 245, 0.98)';
         } else {
             header.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.05)';
+            header.style.backgroundColor = '';
         }
     }
 });

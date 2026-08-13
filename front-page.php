@@ -45,6 +45,23 @@ get_header();
     </div>
 </section>
 
+<!-- BIOGRAPHY PREVIEW SECTION -->
+<section class="bio-preview">
+    <div class="container">
+        <div class="bio-preview-container">
+            <div class="bio-preview-image">
+                <img src="https://via.placeholder.com/400x500?text=Ψυχολόγος" alt="Φωτογραφία Ψυχολόγου" />
+            </div>
+            <div class="bio-preview-content">
+                <h2>Σχετικά με εμένα</h2>
+                <p>Είμαι ψυχολόγος με πάνω από 10 χρόνια εμπειρίας στη δημοσίας και ιδιωτική ψυχολογική φροντίδα. Η πρακτική μου εστιάζεται στη θεραπεία ανθρώπων που αντιμετωπίζουν άγχος, κατάθλιψη, σχεσιακά προβλήματα και αναζητούν προσωπική ανάπτυξη.</p>
+                <p>Πιστεύω ότι κάθε άτομο έχει τη δυναμικότητα για αλλαγή και ίασης. Λειτουργώ ως ευαίσθητη, έμπειρη συνεργάτης στο ταξίδι σας προς το καλύτερο εαυτό σας.</p>
+                <a href="<?php echo home_url('/biography'); ?>" class="btn">Μάθετε Περισσότερα</a>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- WHY CHOOSE SECTION -->
 <section style="background: linear-gradient(135deg, #F5F3F0 0%, #E8E8E0 100%);">
     <div class="container">
